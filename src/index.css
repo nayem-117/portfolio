@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root {
+  --bg-cream: #F9F8F4;
+  --text-dark: #1A1A1A;
+  --accent-green: #2C5F57; /* ওই ডিজাইনের সবুজ রং */
+  --accent-orange: #E86A58; /* ওই ডিজাইনের কমলা রং */
+  --accent-yellow: #F4C45D;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  font-family: 'Inter', sans-serif; /* ক্লিন ফন্ট */
+}
